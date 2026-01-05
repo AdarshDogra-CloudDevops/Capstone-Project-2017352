@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 50px;
+    }
+    .calculator {
+      width: 300px;
+      margin: 0 auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    .calculator input[type="number"] {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #d1d1d1;
+      border-radius: 3px;
+    }
+    .operator {
+      display: inline-block;
+      margin: 10px 5px;
+    }
+    .operator button {
+      padding: 10px 15px;
+      margin: 5px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      border-radius: 3px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .operator button:hover {
+      background-color: #0056b3;
+    }
+    .result {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Simple Calculator</h1>
+  <div class="calculator">
+    <input id="num1" type="number" placeholder="Enter the first number" />
+    <input id="num2" type="number" placeholder="Enter the second number" />
+
+    <div class="operator">
+      <button onclick="calculate('+')">+</button>
+      <button onclick="calculate('-')">-</button>
+      <button onclick="calculate('*')">×</button>
+      <button onclick="calculate('/')">÷</button>
+    </div>
+
+    <div class="result">
+      <h3>Result: <span id="result">0</span></h3>
+    </div>
+  </div>
+
+  <script>
+    function calculate(operator) {
+      const num1 = parseFloat(document.getElementById('num1').value);
+      const num2 = parseFloat(document.getElementById('num2').value);
+      const result = document.getElementById('result');
+
+      if (isNaN(num1) || isNaN(num2)) {
+        result.textContent = "Please enter valid numbers!";
+        return;
+      }
+
+      let computation;
+      if (operator === '+') {
+        computation = num1 + num2;
+      } else if (operator === '-') {
+        computation = num1 - num2;
+      } else if (operator === '*') {
+        computation = num1 * num2;
+      } else if (operator === '/') {
+        if (num2 === 0) {
+          result.textContent = "Error: Division by zero is not allowed!";
+          return;
+        }
+        computation = num1 / num2;
+      }
+
+      result.textContent = computation;
+    }
+  </script>
+</body>
+</html>
+
+[Your HTML code here]
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 50px;
+    }
+    .calculator {
+      width: 300px;
+      margin: 0 auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    .calculator input[type="number"] {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #d1d1d1;
+      border-radius: 3px;
+    }
+    .operator {
+      display: inline-block;
+      margin: 10px 5px;
+    }
+    .operator button {
+      padding: 10px 15px;
+      margin: 5px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      border-radius: 3px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .operator button:hover {
+      background-color: #0056b3;
+    }
+    .result {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Simple Calculator</h1>
+  <div class="calculator">
+    <input id="num1" type="number" placeholder="Enter the first number" />
+    <input id="num2" type="number" placeholder="Enter the second number" />
+
+    <div class="operator">
+      <button onclick="calculate('+')">+</button>
+      <button onclick="calculate('-')">-</button>
+      <button onclick="calculate('*')">×</button>
+      <button onclick="calculate('/')">÷</button>
+    </div>
+
+    <div class="result">
+      <h3>Result: <span id="result">0</span></h3>
+    </div>
+  </div>
+
+  <script>
+    function calculate(operator) {
+      const num1 = parseFloat(document.getElementById('num1').value);
+      const num2 = parseFloat(document.getElementById('num2').value);
+      const result = document.getElementById('result');
+
+      if (isNaN(num1) || isNaN(num2)) {
+        result.textContent = "Please enter valid numbers!";
+        return;
+      }
+
+      let computation;
+      if (operator === '+') {
+        computation = num1 + num2;
+      } else if (operator === '-') {
+        computation = num1 - num2;
+      } else if (operator === '*') {
+        computation = num1 * num2;
+      } else if (operator === '/') {
+        if (num2 === 0) {
+          result.textContent = "Error: Division by zero is not allowed!";
+          return;
+        }
+        computation = num1 / num2;
+      }
+
+      result.textContent = computation;
+    }
+  </script>
+</body>
+</html>
+
+[Your HTML code here]
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 50px;
+    }
+    .calculator {
+      width: 300px;
+      margin: 0 auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    .calculator input[type="number"] {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #d1d1d1;
+      border-radius: 3px;
+    }
+    .operator {
+      display: inline-block;
+      margin: 10px 5px;
+    }
+    .operator button {
+      padding: 10px 15px;
+      margin: 5px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      border-radius: 3px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .operator button:hover {
+      background-color: #0056b3;
+    }
+    .result {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Simple Calculator</h1>
+  <div class="calculator">
+    <input id="num1" type="number" placeholder="Enter the first number" />
+    <input id="num2" type="number" placeholder="Enter the second number" />
+
+    <div class="operator">
+      <button onclick="calculate('+')">+</button>
+      <button onclick="calculate('-')">-</button>
+      <button onclick="calculate('*')">×</button>
+      <button onclick="calculate('/')">÷</button>
+    </div>
+
+    <div class="result">
+      <h3>Result: <span id="result">0</span></h3>
+    </div>
+  </div>
+
+  <script>
+    function calculate(operator) {
+      const num1 = parseFloat(document.getElementById('num1').value);
+      const num2 = parseFloat(document.getElementById('num2').value);
+      const result = document.getElementById('result');
+
+      if (isNaN(num1) || isNaN(num2)) {
+        result.textContent = "Please enter valid numbers!";
+        return;
+      }
+
+      let computation;
+      if (operator === '+') {
+        computation = num1 + num2;
+      } else if (operator === '-') {
+        computation = num1 - num2;
+      } else if (operator === '*') {
+        computation = num1 * num2;
+      } else if (operator === '/') {
+        if (num2 === 0) {
+          result.textContent = "Error: Division by zero is not allowed!";
+          return;
+        }
+        computation = num1 / num2;
+      }
+
+      result.textContent = computation;
+    }
+  </script>
+</body>
+</html>
+
